@@ -40,7 +40,8 @@ BTL_Web_NguyenDuy_K235480106102/
 ├── web1/
 │   └── index.html        # Nội dung website 1
 ├── web2/
-│   └── index.html        # Nội dung website 2
+│  └── index.html        # Nội dung website 2
+├──images/
 └── README.md             # Báo cáo chi tiết Bài tập 1
 ```
 
