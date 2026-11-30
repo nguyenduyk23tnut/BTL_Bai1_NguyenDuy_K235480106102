@@ -30,7 +30,7 @@ Thư mục gốc của dự án được đặt tên theo quy chuẩn định da
 
 ```text
 BTL_Web_NguyenDuy_K235480106102/
-├── .env                  # Lưu TUNNEL_TOKEN (được bỏ qua khỏi Git qua .gitignore)
+├── .env                  # Lưu TUNNEL_TOKEN 
 ├── .env.example          # Tệp mẫu khai báo biến môi trường
 ├── .gitignore            # Quy tắc loại trừ tệp nhạy cảm và tệp tạm
 ├── docker-compose.yml    # Định nghĩa 5 dịch vụ, mạng nội bộ và volume dữ liệu
@@ -41,17 +41,10 @@ BTL_Web_NguyenDuy_K235480106102/
 │   └── index.html        # Nội dung website 1
 ├── web2/
 │   └── index.html        # Nội dung website 2
-├── images/               # Ảnh chụp màn hình minh chứng toàn màn hình
-│   ├── bt1_01_tao_thu_muc.png
-│   ├── bt1_02_docker_compose_ps.png
-│   ├── bt1_03_cloudflare_routes.png
-│   ├── bt1_04_cloudflare_dns.png
-│   ├── bt1_05_web1_result.png
-│   └── bt1_06_web2_result.png
 └── README.md             # Báo cáo chi tiết Bài tập 1
 ```
 
-![Tạo cấu trúc thư mục dự án trên máy ảo Ubuntu](images/bt1_01_tao_thu_muc.png)
+<img width="940" height="525" alt="image" src="https://github.com/user-attachments/assets/13091b0a-a132-4d06-b6af-8223013c226e" />
 
 ---
 
@@ -61,6 +54,8 @@ BTL_Web_NguyenDuy_K235480106102/
 1. Khởi tạo máy ảo Ubuntu Linux trên VMware Workstation và cấu hình mạng ổn định.
 2. Cập nhật danh sách gói hệ thống, cài đặt Docker Engine và Docker Compose plugin (`docker compose`), kiểm tra dịch vụ `docker` đang chạy.
 3. Tạo cây thư mục làm việc `~/BTL_Web_NguyenDuy_K235480106102` bao gồm các thư mục `nginx/conf.d`, `web1`, `web2` và `images`.
+
+<img width="1915" height="1062" alt="image" src="https://github.com/user-attachments/assets/b19e565c-ccda-49a3-a3cd-5ea09e76c468" />
 
 #### 3.2. Xây dựng các tệp cấu hình dịch vụ
 
@@ -217,7 +212,7 @@ docker compose up -d
 docker compose ps
 ```
 
-![Trạng thái 5 container sau khi chạy docker compose up -d và docker compose ps](images/bt1_02_docker_compose_ps.png)
+<img width="940" height="527" alt="image" src="https://github.com/user-attachments/assets/e044f082-31db-4c58-8840-3035d8fdeeb1" />
 
 #### 3.4. Cấu hình tên miền trên Cloudflare và định tuyến Tunnel `NguyenDuy`
 1. Thêm tên miền `laptrinhwebn4.id.vn` vào tài khoản Cloudflare và cập nhật Nameserver tại nhà đăng ký tên miền `.id.vn` cho đến khi tên miền đạt trạng thái **Active**.
@@ -226,18 +221,22 @@ docker compose ps
    * Hostname: `web2.laptrinhwebn4.id.vn` → Service URL: `http://nginx:80`
 3. Kiểm tra mục **DNS → Records** của `laptrinhwebn4.id.vn` để xác nhận hai bản ghi `web1.laptrinhwebn4.id.vn` và `web2.laptrinhwebn4.id.vn` đã được tạo tự động với kiểu `Tunnel`, trỏ tới `NguyenDuy` và bật trạng thái **Proxied**.
 
-![Cấu hình 2 route web1 và web2 trong Cloudflare Tunnel NguyenDuy](images/bt1_03_cloudflare_routes.png)
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/e4cb34cd-ce6a-4f5a-a566-c7c1d9b11e46" />
 
-![Bảng bản ghi DNS tự động tạo cho web1 và web2 trên Cloudflare](images/bt1_04_cloudflare_dns.png)
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/a336628e-6b93-4108-a330-f8d8b54ab5e2" />
+
+<img width="1914" height="1077" alt="image" src="https://github.com/user-attachments/assets/71666678-e979-4d0a-bb69-34152ad5bb04" />
 
 #### 3.5. Kiểm thử truy cập thực tế trên trình duyệt
 Truy cập trực tiếp từ trình duyệt bên ngoài tới hai tên miền phụ:
 * `https://web1.laptrinhwebn4.id.vn`
 * `https://web2.laptrinhwebn4.id.vn`
 
-![Kết quả hiển thị trên trình duyệt khi truy cập web1.laptrinhwebn4.id.vn](images/bt1_05_web1_result.png)
+<img width="1919" height="1078" alt="image" src="https://github.com/user-attachments/assets/ceefd076-0be6-47f2-b6bf-98b4fcbcaac8" />
 
-![Kết quả hiển thị trên trình duyệt khi truy cập web2.laptrinhwebn4.id.vn](images/bt1_06_web2_result.png)
+
+<img width="1917" height="1079" alt="image" src="https://github.com/user-attachments/assets/30957a65-9f3e-4e56-b836-f617f31b0af6" />
+
 
 ---
 
