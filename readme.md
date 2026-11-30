@@ -1,14 +1,13 @@
 # BÁO CÁO BÀI TẬP LỚN - MÔN LẬP TRÌNH WEB
 ## BÀI TẬP 1: XÂY DỰNG HẠ TẦNG MÁY CHỦ VÀ TRIỂN KHAI ĐA TÊN MIỀN (MULTI-DOMAIN HOSTING)
 
-### Thông tin chung
+### Thông tin
 * **Họ và tên sinh viên:** Nguyễn Duy
 * **Mã sinh viên:** K235480106102
 * **Lớp:** K59KTP
 * **Tên học phần:** Lập trình Web
 * **Tên miền chính:** `laptrinhwebn4.id.vn`
 * **Tên miền phụ triển khai:** `web1.laptrinhwebn4.id.vn`, `web2.laptrinhwebn4.id.vn`
-* **Tên Cloudflare Tunnel:** `NguyenDuy`
 
 ---
 
